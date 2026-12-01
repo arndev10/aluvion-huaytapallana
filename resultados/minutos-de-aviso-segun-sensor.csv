@@ -1,0 +1,63 @@
+escenario,km_desde_laguna,cota_m,llegada_al_sensor_min,aviso_para_huancayo_min
+"Chuspicocha, agua limpia",0.0,4638,0.5,66.5
+"Chuspicocha, agua limpia",2.0,4463,9.0,58.0
+"Chuspicocha, agua limpia",4.0,4396,14.5,52.5
+"Chuspicocha, agua limpia",6.0,4321,18.5,48.5
+"Chuspicocha, agua limpia",8.0,4224,22.5,44.5
+"Chuspicocha, agua limpia",10.0,4150,28.0,39.0
+"Chuspicocha, agua limpia",12.0,4009,33.5,33.5
+"Chuspicocha, agua limpia",14.0,3887,38.0,29.0
+"Chuspicocha, agua limpia",16.0,3786,42.0,25.0
+"Chuspicocha, agua limpia",18.0,3699,51.0,16.0
+"Chuspicocha, agua limpia",20.0,3622,55.0,12.0
+"Chuspicocha, agua limpia",22.0,3534,58.5,8.5
+"Chuspicocha, agua limpia",24.0,3465,66.0,1.0
+"Chuspicocha, con escombros",0.0,4638,0.5,186.5
+"Chuspicocha, con escombros",2.0,4463,10.5,176.5
+"Chuspicocha, con escombros",4.0,4396,20.0,167.0
+"Chuspicocha, con escombros",6.0,4321,28.0,159.0
+"Chuspicocha, con escombros",8.0,4224,36.5,150.5
+"Chuspicocha, con escombros",10.0,4150,48.0,139.0
+"Chuspicocha, con escombros",12.0,4009,60.5,126.5
+"Chuspicocha, con escombros",14.0,3887,72.5,114.5
+"Chuspicocha, con escombros",16.0,3786,87.5,99.5
+"Chuspicocha, con escombros",18.0,3699,119.0,68.0
+"Chuspicocha, con escombros",20.0,3622,141.0,46.0
+"Chuspicocha, con escombros",22.0,3534,160.0,27.0
+"Chuspicocha, con escombros",24.0,3465,183.5,3.5
+"Lazo Huntay, lleno",0.0,4640,1.0,65.0
+"Lazo Huntay, lleno",2.0,4472,9.0,57.0
+"Lazo Huntay, lleno",4.0,4343,15.0,51.0
+"Lazo Huntay, lleno",6.0,4235,19.5,46.5
+"Lazo Huntay, lleno",8.0,4156,24.5,41.5
+"Lazo Huntay, lleno",10.0,4030,31.0,35.0
+"Lazo Huntay, lleno",12.0,3906,36.5,29.5
+"Lazo Huntay, lleno",14.0,3798,40.5,25.5
+"Lazo Huntay, lleno",16.0,3719,47.5,18.5
+"Lazo Huntay, lleno",18.0,3636,53.0,13.0
+"Lazo Huntay, lleno",20.0,3549,58.0,8.0
+"Lazo Huntay, lleno",22.0,3478,64.5,1.5
+"Lazo Huntay, avalancha",0.0,4640,0.5,58.5
+"Lazo Huntay, avalancha",2.0,4472,8.0,51.0
+"Lazo Huntay, avalancha",4.0,4343,13.0,46.0
+"Lazo Huntay, avalancha",6.0,4235,18.5,40.5
+"Lazo Huntay, avalancha",8.0,4156,23.0,36.0
+"Lazo Huntay, avalancha",10.0,4030,28.0,31.0
+"Lazo Huntay, avalancha",12.0,3906,32.0,27.0
+"Lazo Huntay, avalancha",14.0,3798,36.5,22.5
+"Lazo Huntay, avalancha",16.0,3719,44.0,15.0
+"Lazo Huntay, avalancha",18.0,3636,48.5,10.5
+"Lazo Huntay, avalancha",20.0,3549,53.0,6.0
+"Lazo Huntay, avalancha",22.0,3478,57.0,2.0
+"Lazo Huntay, avalancha + escombros",0.0,4640,0.5,88.5
+"Lazo Huntay, avalancha + escombros",2.0,4472,10.5,78.5
+"Lazo Huntay, avalancha + escombros",4.0,4343,17.5,71.5
+"Lazo Huntay, avalancha + escombros",6.0,4235,23.0,66.0
+"Lazo Huntay, avalancha + escombros",8.0,4156,29.0,60.0
+"Lazo Huntay, avalancha + escombros",10.0,4030,36.5,52.5
+"Lazo Huntay, avalancha + escombros",12.0,3906,41.5,47.5
+"Lazo Huntay, avalancha + escombros",14.0,3798,48.5,40.5
+"Lazo Huntay, avalancha + escombros",16.0,3719,59.5,29.5
+"Lazo Huntay, avalancha + escombros",18.0,3636,68.5,20.5
+"Lazo Huntay, avalancha + escombros",20.0,3549,76.5,12.5
+"Lazo Huntay, avalancha + escombros",22.0,3478,85.0,4.0

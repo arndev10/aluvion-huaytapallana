@@ -1,0 +1,29 @@
+# Entorno reproducible (pixi + conda-forge). Crear con: pixi install
+# Ejecutar: pixi run python scripts/<script>.py
+[workspace]
+name = "aluvion-huaytapallana"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+python = "3.11.*"
+hydromt_sfincs = "1.2.*"
+pyflwdir = "0.5.*"
+geopandas = "*"
+rasterio = "*"
+xarray = "*"
+netcdf4 = "*"
+scipy = "*"
+matplotlib = "*"
+requests = "*"
+earthengine-api = "*"
+python-dotenv = "*"
+
+# La consola de Windows usa cp1252; sin esto fallan tildes, "³" y flechas en los print
+[activation.env]
+PYTHONIOENCODING = "utf-8"
+PYTHONUTF8 = "1"
+
+[tasks]
+todo = "bash scripts/correr_todo.sh"
+analisis = "python scripts/05_analisis.py"

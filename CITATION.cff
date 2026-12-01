@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, cítalo así."
+title: "Aluvión Huaytapallana → Huancayo: simulación abierta con SFINCS"
+authors:
+  - family-names: "Torres Larriega"
+    given-names: "Arnold"
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/arndev10/aluvion-huaytapallana"
+keywords: [GLOF, aluvión, SFINCS, Deltares, Huancayo, Huaytapallana, alerta temprana, Perú]

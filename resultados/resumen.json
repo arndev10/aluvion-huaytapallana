@@ -1,0 +1,795 @@
+{
+ "umbral_m": 0.3,
+ "referencia_oficial": {
+  "fuente": "INDECI-CEPIG, 'Probable desembalse de la laguna Chuspicocha, en el Nevado de Huaytapallana y su probable impacto en la ciudad de Huancayo', set-2016 (modelamiento del IGP con FLO-2D)",
+  "caudal_max_m3s": 1107,
+  "llegada_zona_urbana_h": 1,
+  "llegada_mantaro_h": 2,
+  "altura_parte_media_m": "> 6",
+  "personas_afectadas": "1,934 (hasta 7,504 en las márgenes del Shullcas)"
+ },
+ "escenarios": [
+  {
+   "carpeta": "huayta-chuspi-q1107-n040",
+   "laguna": "chuspicocha",
+   "pico_m3s": 1107.0,
+   "volumen_m3": 502857.0,
+   "manning": 0.04,
+   "base_hidrograma_min": 15.1,
+   "inicio_rotura_s": 300,
+   "entrada_xy_utm18s": [
+    492345.0,
+    8684325.0
+   ],
+   "espejo_ha": 7.7,
+   "cota_entrada_m": 4637.5,
+   "camino_km": 38.36,
+   "celdas_activas": 255835,
+   "llegada_zona_urbana_min": 67.0,
+   "area_alcanzada_km2": 3.19,
+   "personas_30cm": 4380,
+   "personas_1m": 3660,
+   "area_urbana_alcanzada_ha": 36.1,
+   "llega_Hacienda Acopalca": 37.0,
+   "hmax_Hacienda Acopalca": 15.7,
+   "llega_Vilcacoto": 68.0,
+   "hmax_Vilcacoto": 9.6,
+   "llega_Cullpa Alta": 70.0,
+   "hmax_Cullpa Alta": 7.2,
+   "llega_Uñas": null,
+   "hmax_Uñas": 0.0,
+   "llega_San Carlos": null,
+   "hmax_San Carlos": 0.0,
+   "llega_Huancayo": 110.0,
+   "hmax_Huancayo": 0.8,
+   "llega_El Tambo": null,
+   "hmax_El Tambo": 0.0,
+   "perfil": [
+    {
+     "km": 0.0,
+     "cota_m": 4637.5,
+     "llegada_min": 0.5,
+     "hmax_m": 6.15478515625
+    },
+    {
+     "km": 2.0,
+     "cota_m": 4463.4599609375,
+     "llegada_min": 9.0,
+     "hmax_m": 2.4052734375
+    },
+    {
+     "km": 4.0,
+     "cota_m": 4396.4599609375,
+     "llegada_min": 14.5,
+     "hmax_m": 9.8818359375
+    },
+    {
+     "km": 6.0,
+     "cota_m": 4321.169921875,
+     "llegada_min": 18.5,
+     "hmax_m": 11.96484375
+    },
+    {
+     "km": 8.0,
+     "cota_m": 4223.66015625,
+     "llegada_min": 22.5,
+     "hmax_m": 5.13037109375
+    },
+    {
+     "km": 10.0,
+     "cota_m": 4150.0400390625,
+     "llegada_min": 28.0,
+     "hmax_m": 8.62109375
+    },
+    {
+     "km": 12.0,
+     "cota_m": 4008.659912109375,
+     "llegada_min": 33.5,
+     "hmax_m": 8.80859375
+    },
+    {
+     "km": 14.0,
+     "cota_m": 3887.39990234375,
+     "llegada_min": 38.0,
+     "hmax_m": 8.3642578125
+    },
+    {
+     "km": 16.0,
+     "cota_m": 3785.909912109375,
+     "llegada_min": 42.0,
+     "hmax_m": 5.4697265625
+    },
+    {
+     "km": 18.0,
+     "cota_m": 3699.3798828125,
+     "llegada_min": 51.0,
+     "hmax_m": 8.452880859375
+    },
+    {
+     "km": 20.0,
+     "cota_m": 3622.0,
+     "llegada_min": 55.0,
+     "hmax_m": 8.09765625
+    },
+    {
+     "km": 22.0,
+     "cota_m": 3533.780029296875,
+     "llegada_min": 58.5,
+     "hmax_m": 5.84375
+    },
+    {
+     "km": 24.0,
+     "cota_m": 3465.0,
+     "llegada_min": 66.0,
+     "hmax_m": 4.933837890625
+    },
+    {
+     "km": 26.0,
+     "cota_m": 3407.4599609375,
+     "llegada_min": 71.5,
+     "hmax_m": 5.25146484375
+    },
+    {
+     "km": 28.0,
+     "cota_m": 3360.780029296875,
+     "llegada_min": 80.0,
+     "hmax_m": 7.353515625
+    },
+    {
+     "km": 30.0,
+     "cota_m": 3320.909912109375,
+     "llegada_min": 85.5,
+     "hmax_m": 4.00732421875
+    },
+    {
+     "km": 32.0,
+     "cota_m": 3277.5,
+     "llegada_min": 93.5,
+     "hmax_m": 4.04443359375
+    },
+    {
+     "km": 34.0,
+     "cota_m": 3249.02001953125,
+     "llegada_min": 102.5,
+     "hmax_m": 1.987060546875
+    },
+    {
+     "km": 36.0,
+     "cota_m": 3215.89990234375,
+     "llegada_min": 113.5,
+     "hmax_m": 1.50537109375
+    },
+    {
+     "km": 38.0,
+     "cota_m": 3185.989990234375,
+     "llegada_min": 121.0,
+     "hmax_m": 1.1083984375
+    }
+   ],
+   "escenario": "Chuspicocha, agua limpia",
+   "etiqueta": "Chuspicocha · 0.50 Mm³ · 1,107 m³/s (INDECI) · n = 0.04"
+  },
+  {
+   "carpeta": "huayta-chuspi-q1107-n080",
+   "laguna": "chuspicocha",
+   "pico_m3s": 1107.0,
+   "volumen_m3": 502857.0,
+   "manning": 0.08,
+   "base_hidrograma_min": 15.1,
+   "inicio_rotura_s": 300,
+   "entrada_xy_utm18s": [
+    492345.0,
+    8684325.0
+   ],
+   "espejo_ha": 7.7,
+   "cota_entrada_m": 4637.5,
+   "camino_km": 38.36,
+   "celdas_activas": 255835,
+   "llegada_zona_urbana_min": 187.0,
+   "area_alcanzada_km2": 1.58,
+   "personas_30cm": 270,
+   "personas_1m": 150,
+   "area_urbana_alcanzada_ha": 2.8,
+   "llega_Hacienda Acopalca": 72.0,
+   "hmax_Hacienda Acopalca": 2.0,
+   "llega_Vilcacoto": 193.0,
+   "hmax_Vilcacoto": 1.5,
+   "llega_Cullpa Alta": 200.0,
+   "hmax_Cullpa Alta": 2.0,
+   "llega_Uñas": null,
+   "hmax_Uñas": 0.0,
+   "llega_San Carlos": null,
+   "hmax_San Carlos": 0.0,
+   "llega_Huancayo": null,
+   "hmax_Huancayo": 0.0,
+   "llega_El Tambo": null,
+   "hmax_El Tambo": 0.0,
+   "perfil": [
+    {
+     "km": 0.0,
+     "cota_m": 4637.5,
+     "llegada_min": 0.5,
+     "hmax_m": 7.9345703125
+    },
+    {
+     "km": 2.0,
+     "cota_m": 4463.4599609375,
+     "llegada_min": 10.5,
+     "hmax_m": 1.439453125
+    },
+    {
+     "km": 4.0,
+     "cota_m": 4396.4599609375,
+     "llegada_min": 20.0,
+     "hmax_m": 4.43603515625
+    },
+    {
+     "km": 6.0,
+     "cota_m": 4321.169921875,
+     "llegada_min": 28.0,
+     "hmax_m": 2.3681640625
+    },
+    {
+     "km": 8.0,
+     "cota_m": 4223.66015625,
+     "llegada_min": 36.5,
+     "hmax_m": 2.81884765625
+    },
+    {
+     "km": 10.0,
+     "cota_m": 4150.0400390625,
+     "llegada_min": 48.0,
+     "hmax_m": 3.06689453125
+    },
+    {
+     "km": 12.0,
+     "cota_m": 4008.659912109375,
+     "llegada_min": 60.5,
+     "hmax_m": 1.99462890625
+    },
+    {
+     "km": 14.0,
+     "cota_m": 3887.39990234375,
+     "llegada_min": 72.5,
+     "hmax_m": 1.144775390625
+    },
+    {
+     "km": 16.0,
+     "cota_m": 3785.909912109375,
+     "llegada_min": 87.5,
+     "hmax_m": 0.4013671875
+    },
+    {
+     "km": 18.0,
+     "cota_m": 3699.3798828125,
+     "llegada_min": 119.0,
+     "hmax_m": 1.138671875
+    },
+    {
+     "km": 20.0,
+     "cota_m": 3622.0,
+     "llegada_min": 141.0,
+     "hmax_m": 0.747802734375
+    },
+    {
+     "km": 22.0,
+     "cota_m": 3533.780029296875,
+     "llegada_min": 160.0,
+     "hmax_m": 0.77978515625
+    },
+    {
+     "km": 24.0,
+     "cota_m": 3465.0,
+     "llegada_min": 183.5,
+     "hmax_m": 0.72021484375
+    },
+    {
+     "km": 26.0,
+     "cota_m": 3407.4599609375,
+     "llegada_min": 206.0,
+     "hmax_m": 1.8291015625
+    },
+    {
+     "km": 28.0,
+     "cota_m": 3360.780029296875,
+     "llegada_min": 234.5,
+     "hmax_m": 0.76513671875
+    },
+    {
+     "km": 30.0,
+     "cota_m": 3320.909912109375,
+     "llegada_min": NaN,
+     "hmax_m": 0.0
+    },
+    {
+     "km": 32.0,
+     "cota_m": 3277.5,
+     "llegada_min": NaN,
+     "hmax_m": 0.0
+    },
+    {
+     "km": 34.0,
+     "cota_m": 3249.02001953125,
+     "llegada_min": NaN,
+     "hmax_m": 0.0
+    },
+    {
+     "km": 36.0,
+     "cota_m": 3215.89990234375,
+     "llegada_min": NaN,
+     "hmax_m": 0.0
+    },
+    {
+     "km": 38.0,
+     "cota_m": 3185.989990234375,
+     "llegada_min": NaN,
+     "hmax_m": 0.0
+    }
+   ],
+   "escenario": "Chuspicocha, con escombros",
+   "etiqueta": "Chuspicocha · 0.50 Mm³ · 1,107 m³/s · n = 0.08 (escombros)"
+  },
+  {
+   "carpeta": "huayta-lazo-v963-n040",
+   "laguna": "lazohuntay",
+   "pico_m3s": 937.0,
+   "volumen_m3": 962813.0,
+   "manning": 0.04,
+   "base_hidrograma_min": 34.3,
+   "inicio_rotura_s": 300,
+   "entrada_xy_utm18s": [
+    493305.0,
+    8681505.0
+   ],
+   "espejo_ha": 23.9,
+   "cota_entrada_m": 4639.52001953125,
+   "camino_km": 36.71,
+   "celdas_activas": 246322,
+   "llegada_zona_urbana_min": 66.0,
+   "area_alcanzada_km2": 4.79,
+   "personas_30cm": 8430,
+   "personas_1m": 7400,
+   "area_urbana_alcanzada_ha": 77.7,
+   "llega_Hacienda Acopalca": 36.0,
+   "hmax_Hacienda Acopalca": 14.6,
+   "llega_Vilcacoto": 67.0,
+   "hmax_Vilcacoto": 14.1,
+   "llega_Cullpa Alta": 69.0,
+   "hmax_Cullpa Alta": 14.1,
+   "llega_Uñas": null,
+   "hmax_Uñas": 0.0,
+   "llega_San Carlos": null,
+   "hmax_San Carlos": 0.0,
+   "llega_Huancayo": 99.0,
+   "hmax_Huancayo": 8.7,
+   "llega_El Tambo": null,
+   "hmax_El Tambo": 0.0,
+   "perfil": [
+    {
+     "km": 0.0,
+     "cota_m": 4639.52001953125,
+     "llegada_min": 1.0,
+     "hmax_m": 3.11669921875
+    },
+    {
+     "km": 2.0,
+     "cota_m": 4471.7998046875,
+     "llegada_min": 9.0,
+     "hmax_m": 4.2216796875
+    },
+    {
+     "km": 4.0,
+     "cota_m": 4343.18017578125,
+     "llegada_min": 15.0,
+     "hmax_m": 7.01806640625
+    },
+    {
+     "km": 6.0,
+     "cota_m": 4235.240234375,
+     "llegada_min": 19.5,
+     "hmax_m": 8.1279296875
+    },
+    {
+     "km": 8.0,
+     "cota_m": 4156.02978515625,
+     "llegada_min": 24.5,
+     "hmax_m": 7.95947265625
+    },
+    {
+     "km": 10.0,
+     "cota_m": 4030.469970703125,
+     "llegada_min": 31.0,
+     "hmax_m": 9.527587890625
+    },
+    {
+     "km": 12.0,
+     "cota_m": 3906.260009765625,
+     "llegada_min": 36.5,
+     "hmax_m": 8.400390625
+    },
+    {
+     "km": 14.0,
+     "cota_m": 3797.72998046875,
+     "llegada_min": 40.5,
+     "hmax_m": 9.10400390625
+    },
+    {
+     "km": 16.0,
+     "cota_m": 3719.010009765625,
+     "llegada_min": 47.5,
+     "hmax_m": 10.57861328125
+    },
+    {
+     "km": 18.0,
+     "cota_m": 3635.64990234375,
+     "llegada_min": 53.0,
+     "hmax_m": 9.6650390625
+    },
+    {
+     "km": 20.0,
+     "cota_m": 3548.7099609375,
+     "llegada_min": 58.0,
+     "hmax_m": 5.641357421875
+    },
+    {
+     "km": 22.0,
+     "cota_m": 3478.39990234375,
+     "llegada_min": 64.5,
+     "hmax_m": 2.840087890625
+    },
+    {
+     "km": 24.0,
+     "cota_m": 3417.050048828125,
+     "llegada_min": 69.0,
+     "hmax_m": 5.85498046875
+    },
+    {
+     "km": 26.0,
+     "cota_m": 3369.4599609375,
+     "llegada_min": 73.0,
+     "hmax_m": 10.06884765625
+    },
+    {
+     "km": 28.0,
+     "cota_m": 3329.47998046875,
+     "llegada_min": 79.0,
+     "hmax_m": 5.879638671875
+    },
+    {
+     "km": 30.0,
+     "cota_m": 3282.139892578125,
+     "llegada_min": 87.0,
+     "hmax_m": 4.1240234375
+    },
+    {
+     "km": 32.0,
+     "cota_m": 3252.2099609375,
+     "llegada_min": 93.0,
+     "hmax_m": 7.9912109375
+    },
+    {
+     "km": 34.0,
+     "cota_m": 3229.3701171875,
+     "llegada_min": 101.5,
+     "hmax_m": 5.78125
+    },
+    {
+     "km": 36.0,
+     "cota_m": 3190.3701171875,
+     "llegada_min": 107.5,
+     "hmax_m": 5.14501953125
+    }
+   ],
+   "escenario": "Lazo Huntay, lleno",
+   "etiqueta": "Lazo Huntay · 0.96 Mm³ (INAIGEM, por confirmar) · 937 m³/s · n = 0.04"
+  },
+  {
+   "carpeta": "huayta-lazo-v1500-n040",
+   "laguna": "lazohuntay",
+   "pico_m3s": 1471.0,
+   "volumen_m3": 1500000.0,
+   "manning": 0.04,
+   "base_hidrograma_min": 34.0,
+   "inicio_rotura_s": 300,
+   "entrada_xy_utm18s": [
+    493305.0,
+    8681505.0
+   ],
+   "espejo_ha": 23.9,
+   "cota_entrada_m": 4639.52001953125,
+   "camino_km": 36.71,
+   "celdas_activas": 246322,
+   "llegada_zona_urbana_min": 59.0,
+   "area_alcanzada_km2": 6.19,
+   "personas_30cm": 11100,
+   "personas_1m": 9130,
+   "area_urbana_alcanzada_ha": 109.9,
+   "llega_Hacienda Acopalca": 33.0,
+   "hmax_Hacienda Acopalca": 19.9,
+   "llega_Vilcacoto": 60.0,
+   "hmax_Vilcacoto": 12.3,
+   "llega_Cullpa Alta": 62.0,
+   "hmax_Cullpa Alta": 12.3,
+   "llega_Uñas": null,
+   "hmax_Uñas": 0.0,
+   "llega_San Carlos": null,
+   "hmax_San Carlos": 0.0,
+   "llega_Huancayo": 89.0,
+   "hmax_Huancayo": 8.2,
+   "llega_El Tambo": null,
+   "hmax_El Tambo": 0.0,
+   "perfil": [
+    {
+     "km": 0.0,
+     "cota_m": 4639.52001953125,
+     "llegada_min": 0.5,
+     "hmax_m": 4.81201171875
+    },
+    {
+     "km": 2.0,
+     "cota_m": 4471.7998046875,
+     "llegada_min": 8.0,
+     "hmax_m": 5.07861328125
+    },
+    {
+     "km": 4.0,
+     "cota_m": 4343.18017578125,
+     "llegada_min": 13.0,
+     "hmax_m": 7.3701171875
+    },
+    {
+     "km": 6.0,
+     "cota_m": 4235.240234375,
+     "llegada_min": 18.5,
+     "hmax_m": 10.08642578125
+    },
+    {
+     "km": 8.0,
+     "cota_m": 4156.02978515625,
+     "llegada_min": 23.0,
+     "hmax_m": 11.76171875
+    },
+    {
+     "km": 10.0,
+     "cota_m": 4030.469970703125,
+     "llegada_min": 28.0,
+     "hmax_m": 9.4716796875
+    },
+    {
+     "km": 12.0,
+     "cota_m": 3906.260009765625,
+     "llegada_min": 32.0,
+     "hmax_m": 7.771484375
+    },
+    {
+     "km": 14.0,
+     "cota_m": 3797.72998046875,
+     "llegada_min": 36.5,
+     "hmax_m": 9.749755859375
+    },
+    {
+     "km": 16.0,
+     "cota_m": 3719.010009765625,
+     "llegada_min": 44.0,
+     "hmax_m": 10.101806640625
+    },
+    {
+     "km": 18.0,
+     "cota_m": 3635.64990234375,
+     "llegada_min": 48.5,
+     "hmax_m": 9.57080078125
+    },
+    {
+     "km": 20.0,
+     "cota_m": 3548.7099609375,
+     "llegada_min": 53.0,
+     "hmax_m": 7.760498046875
+    },
+    {
+     "km": 22.0,
+     "cota_m": 3478.39990234375,
+     "llegada_min": 57.0,
+     "hmax_m": 9.03515625
+    },
+    {
+     "km": 24.0,
+     "cota_m": 3417.050048828125,
+     "llegada_min": 62.5,
+     "hmax_m": 10.1787109375
+    },
+    {
+     "km": 26.0,
+     "cota_m": 3369.4599609375,
+     "llegada_min": 66.5,
+     "hmax_m": 11.744140625
+    },
+    {
+     "km": 28.0,
+     "cota_m": 3329.47998046875,
+     "llegada_min": 73.0,
+     "hmax_m": 6.03466796875
+    },
+    {
+     "km": 30.0,
+     "cota_m": 3282.139892578125,
+     "llegada_min": 78.5,
+     "hmax_m": 6.0107421875
+    },
+    {
+     "km": 32.0,
+     "cota_m": 3252.2099609375,
+     "llegada_min": 84.0,
+     "hmax_m": 7.94775390625
+    },
+    {
+     "km": 34.0,
+     "cota_m": 3229.3701171875,
+     "llegada_min": 91.0,
+     "hmax_m": 8.280517578125
+    },
+    {
+     "km": 36.0,
+     "cota_m": 3190.3701171875,
+     "llegada_min": 96.5,
+     "hmax_m": 4.50390625
+    }
+   ],
+   "escenario": "Lazo Huntay, avalancha",
+   "etiqueta": "Lazo Huntay · 1.5 Mm³ (escenario propio: avalancha) · 1,471 m³/s · n = 0.04"
+  },
+  {
+   "carpeta": "huayta-lazo-v1500-n080",
+   "laguna": "lazohuntay",
+   "pico_m3s": 1471.0,
+   "volumen_m3": 1500000.0,
+   "manning": 0.08,
+   "base_hidrograma_min": 34.0,
+   "inicio_rotura_s": 300,
+   "entrada_xy_utm18s": [
+    493305.0,
+    8681505.0
+   ],
+   "espejo_ha": 23.9,
+   "cota_entrada_m": 4639.52001953125,
+   "camino_km": 36.71,
+   "celdas_activas": 246322,
+   "llegada_zona_urbana_min": 89.0,
+   "area_alcanzada_km2": 2.95,
+   "personas_30cm": 4910,
+   "personas_1m": 3540,
+   "area_urbana_alcanzada_ha": 37.8,
+   "llega_Hacienda Acopalca": 42.0,
+   "hmax_Hacienda Acopalca": 12.9,
+   "llega_Vilcacoto": 91.0,
+   "hmax_Vilcacoto": 4.1,
+   "llega_Cullpa Alta": 94.0,
+   "hmax_Cullpa Alta": 5.6,
+   "llega_Uñas": null,
+   "hmax_Uñas": 0.0,
+   "llega_San Carlos": null,
+   "hmax_San Carlos": 0.0,
+   "llega_Huancayo": 151.0,
+   "hmax_Huancayo": 2.2,
+   "llega_El Tambo": null,
+   "hmax_El Tambo": 0.0,
+   "perfil": [
+    {
+     "km": 0.0,
+     "cota_m": 4639.52001953125,
+     "llegada_min": 0.5,
+     "hmax_m": 4.8115234375
+    },
+    {
+     "km": 2.0,
+     "cota_m": 4471.7998046875,
+     "llegada_min": 10.5,
+     "hmax_m": 4.494140625
+    },
+    {
+     "km": 4.0,
+     "cota_m": 4343.18017578125,
+     "llegada_min": 17.5,
+     "hmax_m": 4.12744140625
+    },
+    {
+     "km": 6.0,
+     "cota_m": 4235.240234375,
+     "llegada_min": 23.0,
+     "hmax_m": 7.05859375
+    },
+    {
+     "km": 8.0,
+     "cota_m": 4156.02978515625,
+     "llegada_min": 29.0,
+     "hmax_m": 8.1044921875
+    },
+    {
+     "km": 10.0,
+     "cota_m": 4030.469970703125,
+     "llegada_min": 36.5,
+     "hmax_m": 6.115966796875
+    },
+    {
+     "km": 12.0,
+     "cota_m": 3906.260009765625,
+     "llegada_min": 41.5,
+     "hmax_m": 7.081787109375
+    },
+    {
+     "km": 14.0,
+     "cota_m": 3797.72998046875,
+     "llegada_min": 48.5,
+     "hmax_m": 5.61669921875
+    },
+    {
+     "km": 16.0,
+     "cota_m": 3719.010009765625,
+     "llegada_min": 59.5,
+     "hmax_m": 3.150146484375
+    },
+    {
+     "km": 18.0,
+     "cota_m": 3635.64990234375,
+     "llegada_min": 68.5,
+     "hmax_m": 5.43798828125
+    },
+    {
+     "km": 20.0,
+     "cota_m": 3548.7099609375,
+     "llegada_min": 76.5,
+     "hmax_m": 2.298095703125
+    },
+    {
+     "km": 22.0,
+     "cota_m": 3478.39990234375,
+     "llegada_min": 85.0,
+     "hmax_m": 1.79248046875
+    },
+    {
+     "km": 24.0,
+     "cota_m": 3417.050048828125,
+     "llegada_min": 94.0,
+     "hmax_m": 3.36669921875
+    },
+    {
+     "km": 26.0,
+     "cota_m": 3369.4599609375,
+     "llegada_min": 104.5,
+     "hmax_m": 4.498291015625
+    },
+    {
+     "km": 28.0,
+     "cota_m": 3329.47998046875,
+     "llegada_min": 115.5,
+     "hmax_m": 3.06982421875
+    },
+    {
+     "km": 30.0,
+     "cota_m": 3282.139892578125,
+     "llegada_min": 128.5,
+     "hmax_m": 2.971923828125
+    },
+    {
+     "km": 32.0,
+     "cota_m": 3252.2099609375,
+     "llegada_min": 141.0,
+     "hmax_m": 3.1396484375
+    },
+    {
+     "km": 34.0,
+     "cota_m": 3229.3701171875,
+     "llegada_min": 157.5,
+     "hmax_m": 2.03125
+    },
+    {
+     "km": 36.0,
+     "cota_m": 3190.3701171875,
+     "llegada_min": 170.0,
+     "hmax_m": 2.73486328125
+    }
+   ],
+   "escenario": "Lazo Huntay, avalancha + escombros",
+   "etiqueta": "Lazo Huntay · 1.5 Mm³ · 1,471 m³/s · n = 0.08"
+  }
+ ]
+}
